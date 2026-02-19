@@ -1,0 +1,23 @@
+{
+  "name": "perfect_stack",
+  "version": "1.0.0",
+  "description": "none exist, just best team to build best product to do best function.",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/spruil/perfect_stack.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/spruil/perfect_stack/issues"
+  },
+  "homepage": "https://github.com/spruil/perfect_stack#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.0"
+  }
+}
